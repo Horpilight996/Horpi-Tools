@@ -1,0 +1,34 @@
+No,Termék,Platform,Type,Szint,Ár csoport,Fix ár,Áfa %,Össz ár,Pénznem
+1,Show Engine,Windows & MacOS,Software,Basic,SZABAD ÁR ,,"27,00%",0,HUF
+2,Show Engine,Windows & MacOS,Software,Pro,FIX ÁR,"  10 000,00 Ft ","27,00%","  12 700,00 Ft ",HUF
+3,Show Engine,Android & IOS,Remote APP,Basic,FREE,,"27,00%",0,HUF
+4,Show Engine,Reaper,Plugin,Basic,FREE,,"27,00%",0,HUF
+5,Show Engine,Grandma3,Plugin,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+6,Cue Engine,Windows & MacOS,Software,Basic,SZABAD ÁR ,,"27,00%",0,HUF
+7,Cue Engine,Windows & MacOS,Software,Pro,FIX ÁR,"  10 000,00 Ft ","27,00%","  12 700,00 Ft ",HUF
+8,Cue Engine,Android & IOS,Remote / Viewer APP,Basic,FREE,,"27,00%",0,HUF
+9,Cue Engine,WEB,Full APP,Basic,FREE,,"27,00%",0,HUF
+10,Cue Engine,Grandma3 / viewer,Plugin,Basic,FREE,,"27,00%",0,HUF
+11,Network Engine,Windows & MacOS,Software,Basic,FIX ÁR,"  7 500,00 Ft ","27,00%","  9 525,00 Ft ",HUF
+12,Network Engine,Grandma3 / viewer,Plugin,Basic,FREE,,"27,00%",0,HUF
+13,Network Engine,WEB,Remote / Viewer APP,Basic,FREE,,"27,00%",0,HUF
+14,Tour Sheet,Windows & MacOS,Software,Basic,FREE / ELŐFIZETÉS,,"27,00%",0,HUF
+15,Tour Sheet,Android & IOS,Full APP,Basic,FREE / ELŐFIZETÉS,,"27,00%",0,HUF
+16,Tour Sheet,WEB,Full APP,Basic,FREE / ELŐFIZETÉS,,"27,00%",0,HUF
+17,Rider Finder,Windows & MacOS,Software,Basic,FREE,,"27,00%",0,HUF
+18,Rider Finder,Android & IOS,Full APP,Basic,FREE,,"27,00%",0,HUF
+19,Rider Finder,WEB,Full APP,Basic,FREE,,"27,00%",0,HUF
+20,Hack Engine,Grandma3,Plugin,Basic,FIX ÁR,"  3 500,00 Ft ","27,00%","  4 445,00 Ft ",HUF
+21,Lock Engine,Grandma3,Plugin,Basic,FIX ÁR,"  12 000,00 Ft ","27,00%","  15 240,00 Ft ",HUF
+22,Pyro engine,Grandma3,Plugin,Basic,FIX ÁR,"  8 000,00 Ft ","27,00%","  10 160,00 Ft ",HUF
+23,Game 1,Grandma3,Plugin,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+24,Game 1,Android & IOS,Full APP,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+25,Game 2,Grandma3,Plugin,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+26,Game 2,Android & IOS,Full APP,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+27,Game 3,Grandma3,Plugin,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+28,Game 3,Android & IOS,Full APP,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+29,Game 4,Grandma3,Plugin,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+30,Game 4,Android & IOS,Full APP,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+31,Game 5,Grandma3,Plugin,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+32,Game 5,Android & IOS,Full APP,Basic,FIX ÁR,"  5 000,00 Ft ","27,00%","  6 350,00 Ft ",HUF
+33,Stage Rat,Android & IOS,Full APP,Basic,FREE,,"27,00%",0,HUF
