@@ -1,0 +1,14 @@
+# ShowEngine 0.8.3.0 – saját show teszt
+
+Kód: `02 - Code/ShowEngine_by_Horpi_v0_8_3_0.lua`. About: 0.8.3.0. A korábbi kiadások megmaradtak. A működő show másolatán kezdd, a végén az RPP-t is mentsd.
+
+1. **Egyedi Control:** meglévő teljes note/channel FX mellett adj más Channel/Note értéket és MIDI outputot. Apply után a tényleges FX és REAPER output változzon. Cancel Apply előtt ne módosítsa őket. Channel 0 = input csatorna megtartása; note 0 érvényes. Egész számokat láss. Audio send/Master és sávnév maradjon.
+2. **Metaadatok:** Pyro, MA3 Object/Number/Key külön is szerkeszthető; Apply, RPP Save és újranyitás után maradjon meg. Type-lista végén „+”: vegyél fel saját, akár ékezetes feliratot, válaszd másik sávhoz is. Save/RPP-mentés után jelenjen meg újra. Új felirat + Cancel ne mentődjön.
+3. **Auto Patch:** a táblázat Control-sorszámait használd, 1…N; nem REAPER track-számok. Start + Step, pl. note 20 + 1, channel 2 + 0, MA3 number 100 + 1. Üres mező megtartja az adott értéket, üres Step 0. Üres From/To teljes lista; pl. 2…4 csak az adott sorok. Negatív Step is működhet. Note 127 + 1 több soron hibázzon teljes módosítás nélkül.
+4. **Globális Apply:** Output/Object/Key külön gombjai ugyanazt a From/To-tartományt használják. Output None = MIDI kikapcsolása; üres Object/Key + Apply = adat törlése. A Patch/globális Apply a Setup többi pending beállítását is alkalmazza. Apply után a Cancel már nem vonja vissza: REAPER Undo kell.
+5. **Fix:** teljes FX bypass/offline állapotán próbáld a sor Fixet, majd több javítható sávon Fix all-t. Hiányzó/hiányos/többértelmű FX-et most kézi javításra jelöl, nem telepít/cserél. Fix all a javíthatókat elvégzi és a kihagyottakat megnevezi. Pending Control-edit esetén előbb Apply/Cancel szükséges. Fix azonnali, Undo-val vonható vissza.
+6. **Hibakezelés:** Channel 17 / Note 128 / hibás MA3 szám / elérhetetlen kimenet ne írjon részleges eredményt. Control keresőnevét külön Apply-jal módosítsd, ne a régi sávok szerkesztésével együtt. A törölt/áthelyezett sávra nem szabad vakon ráírnia.
+7. **Health:** ugyanazt a channel/note/FX állapotot lássa, mint a Control-tábla, a Fix után frissüljön. A Control sávokat az itemek engedélyezésétől függetlenül ellenőrzi. A teljes Health más hibáit ez a kör nem zárja le.
+8. **Hotkey:** Marker roles / global shortcut gombra kattints. Ha megnyílik a REAPER dialog, rendelj billentyűt, majd Setupból kilépve a REAPER főablakából adj markert a dalrégión belül. Futó SE kell. Ha még hibázik, a teljes új üzenet kell: mappalétrehozás / Write/close / Register action + konkrét útvonal. A kötés gépi REAPER-beállítás, Setup Cancel nem vonja vissza.
+
+Az automatikus működési és háromnyelvű renderpróbák sikeresek, helyettesített REAPER API-val. A valódi show/FX/output/hotkey/Undo próbát még nálad kell ellenőrizni. Feedback: `04 - User feedback`.

@@ -1,0 +1,3226 @@
+<REAPER_PROJECT 0.1 "7.83/win64" 1793033650 0
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 128
+  ENVATTACH 1
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 32 0
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 600
+  GRID 3199 8 0.03125 8 1 0 0 0
+  TIMEMODE 5 2 -1 25 0 0 -1 0
+  VIDEO_CONFIG 0 0 256
+  PANMODE 3
+  CURSOR 300
+  ZOOM 0.15180342388636 0 0
+  VZOOMEX 0 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 25 100 40 1000 300 0 0 1 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "" ""
+  <RECORD_CFG
+    ZXZhdxgAAA==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE ""
+  RENDER_PATTERN ""
+  RENDER_FMT 0 2 0
+  RENDER_1X 0 0
+  RENDER_RANGE 1 0 0 18 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 0
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 0
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 44100 0 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 800 1600 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 0
+  SELECTION2 0 0
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_TRACKID {37DFCD13-4163-4A7D-847D-B96C5FE3274A}
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {54F719F5-8A91-488F-ACAA-9905F57C3D46}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {078980D5-2059-4AFC-949C-E03469ACFFFA}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1 0
+  RULERLANE 2 8 "" 0 -1 0
+  <PROJBAY
+  >
+  <TRACK {D2D03727-3850-4419-A989-19113C43E1DE}
+    NAME SONG
+    PEAKCOL 33488896
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 1
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 1
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 64 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {D2D03727-3850-4419-A989-19113C43E1DE}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+  >
+  <TRACK {7DAB2062-5217-41D9-9CC3-1D4A3E1E57EE}
+    NAME "LIVE REC"
+    PEAKCOL 33488896
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {7DAB2062-5217-41D9-9CC3-1D4A3E1E57EE}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+  >
+  <TRACK {2F02FB91-9A24-4C2E-86E0-BD8481E2207F}
+    NAME HD
+    PEAKCOL 33521664
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 1
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 64 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2F02FB91-9A24-4C2E-86E0-BD8481E2207F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+  >
+  <TRACK {7F3DD74F-04A5-4BB8-8C44-BB58A48E55AA}
+    NAME DRUM
+    PEAKCOL 33521664
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 1
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 64 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {7F3DD74F-04A5-4BB8-8C44-BB58A48E55AA}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+  >
+  <TRACK {57E84137-D284-4B5A-82E5-ACCEF86599EA}
+    NAME CLICK
+    PEAKCOL 24738169
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 1
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 64 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {57E84137-D284-4B5A-82E5-ACCEF86599EA}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+  >
+  <TRACK {5BEE9B39-164D-46AE-9E76-18E32C83485F}
+    NAME VISUAL
+    PEAKCOL 33489024
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {5BEE9B39-164D-46AE-9E76-18E32C83485F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+  >
+  <TRACK {6E623247-F6AA-4D41-B936-AC001AC289ED}
+    NAME "TIMECODE (SMPTE)"
+    PEAKCOL 16777471
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {6E623247-F6AA-4D41-B936-AC001AC289ED}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 0 0
+  >
+  <TRACK {92FA01A1-2BFB-47FA-BDDD-962FC5375C63}
+    NAME "TIMECODE (MIDI)"
+    PEAKCOL 16777471
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {92FA01A1-2BFB-47FA-BDDD-962FC5375C63}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 0 0
+  >
+  <TRACK {F3A39543-BF67-4533-9E23-2174FCAFB22A}
+    NAME "SHOW CONTROL (MIDI)"
+    PEAKCOL 16842751
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 2 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F3A39543-BF67-4533-9E23-2174FCAFB22A}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 0 0
+  >
+  <TRACK {322F2A90-2B8C-423C-B0D7-05E5C5D37AC4}
+    NAME 1
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {322F2A90-2B8C-423C-B0D7-05E5C5D37AC4}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {A7904DC6-02CC-4AC4-AAE7-B87B3566E5B4}
+      WAK 0 0
+    >
+  >
+  <TRACK {DEB718CE-9AC2-48E8-A31C-1DB785CD9317}
+    NAME 2
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {DEB718CE-9AC2-48E8-A31C-1DB785CD9317}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {C4E60A15-B41B-4571-845F-91D319F50509}
+      WAK 0 0
+    >
+  >
+  <TRACK {270B4BAF-5785-459A-B2FD-C3276078254F}
+    NAME 3
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {270B4BAF-5785-459A-B2FD-C3276078254F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {7ED42D98-CF2A-4F73-9DC3-5CFD028BACC1}
+      WAK 0 0
+    >
+  >
+  <TRACK {B6C2D69D-6D9F-4E41-8FE4-CD58336CB2C7}
+    NAME 4
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {B6C2D69D-6D9F-4E41-8FE4-CD58336CB2C7}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {44FB24A8-183E-4888-A717-A9B39F2EC2C4}
+      WAK 0 0
+    >
+  >
+  <TRACK {231226C4-9255-445F-9C15-2C60ACB62B59}
+    NAME 5
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {231226C4-9255-445F-9C15-2C60ACB62B59}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {E7AD585E-C8A7-46AC-83C3-B04FF1EFAA82}
+      WAK 0 0
+    >
+  >
+  <TRACK {CE9F3503-F3F5-4266-B23B-466572A9DAD2}
+    NAME 6
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {CE9F3503-F3F5-4266-B23B-466572A9DAD2}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {C388A269-DB28-41AC-A094-2B0BF118046A}
+      WAK 0 0
+    >
+  >
+  <TRACK {AFFC6A44-39FB-4817-BE71-9EB9FDC91791}
+    NAME 7
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {AFFC6A44-39FB-4817-BE71-9EB9FDC91791}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {4520460D-54C7-4C4B-8381-E6C23D9713AD}
+      WAK 0 0
+    >
+  >
+  <TRACK {D5424149-D756-4F7D-A37D-C18661850B1A}
+    NAME 8
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {D5424149-D756-4F7D-A37D-C18661850B1A}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {186929A6-831B-4724-89F3-B1C8062F5120}
+      WAK 0 0
+    >
+  >
+  <TRACK {C008C273-6548-4DB0-98CD-194752F1E607}
+    NAME 9
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C008C273-6548-4DB0-98CD-194752F1E607}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {1815955F-E4AD-489B-8EA0-F8CAC04BDD81}
+      WAK 0 0
+    >
+  >
+  <TRACK {F5E78655-3015-438B-AC6E-86BB13F20217}
+    NAME 10
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F5E78655-3015-438B-AC6E-86BB13F20217}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {3C274EAD-0DD4-4B27-943C-14EC4E86B252}
+      WAK 0 0
+    >
+  >
+  <TRACK {F27F1924-A182-4D90-862C-24C5E838716F}
+    NAME 11
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F27F1924-A182-4D90-862C-24C5E838716F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {F89BC9DA-5125-46F2-8137-2F8B286DBEEB}
+      WAK 0 0
+    >
+  >
+  <TRACK {BC8AA7EC-6704-4C0C-BD72-3D677818A458}
+    NAME 12
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {BC8AA7EC-6704-4C0C-BD72-3D677818A458}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {FC419D56-3518-4558-BE28-E884C22F25EA}
+      WAK 0 0
+    >
+  >
+  <TRACK {0F55B584-8A4D-49B7-9D2E-CDF313E9F4A1}
+    NAME 13
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {0F55B584-8A4D-49B7-9D2E-CDF313E9F4A1}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {02234902-C22F-4D36-8975-14174C3FF42B}
+      WAK 0 0
+    >
+  >
+  <TRACK {C6B51B61-D9D1-4391-8D7C-EB04DD1241DF}
+    NAME 14
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C6B51B61-D9D1-4391-8D7C-EB04DD1241DF}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {78B333F9-5413-4B8B-A5B0-CC2504B30426}
+      WAK 0 0
+    >
+  >
+  <TRACK {F3BCDCB4-B831-40FE-BBDA-7790BE11ADC9}
+    NAME 15
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F3BCDCB4-B831-40FE-BBDA-7790BE11ADC9}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {2AC230D5-A503-4DA0-82AE-2A810D9D20D3}
+      WAK 0 0
+    >
+  >
+  <TRACK {0F929F83-261D-4815-85E5-47D72C2FF6C2}
+    NAME 16
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {0F929F83-261D-4815-85E5-47D72C2FF6C2}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {A7B36C25-F095-43B4-8B2F-0F2F3544BBE7}
+      WAK 0 0
+    >
+  >
+  <TRACK {6BE0EB9A-BF98-41DB-91B9-C03CCF565684}
+    NAME 17
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {6BE0EB9A-BF98-41DB-91B9-C03CCF565684}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {49A0458C-13AA-4424-96AE-B2D711816E23}
+      WAK 0 0
+    >
+  >
+  <TRACK {96C4652B-C85D-4220-9452-679D26C631A5}
+    NAME 18
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {96C4652B-C85D-4220-9452-679D26C631A5}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {F48919E4-A1EA-4151-BE31-61C46DC6E340}
+      WAK 0 0
+    >
+  >
+  <TRACK {CC239954-2933-4741-8211-97395F910AF4}
+    NAME 19
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {CC239954-2933-4741-8211-97395F910AF4}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {6B6BAABF-AFE9-4CC7-8D4C-A198D3385C68}
+      WAK 0 0
+    >
+  >
+  <TRACK {914C0EF3-E10A-4594-B2EE-21027E3613A6}
+    NAME 20
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {914C0EF3-E10A-4594-B2EE-21027E3613A6}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {AF98C63F-4BC1-4615-B08F-114456EA3D92}
+      WAK 0 0
+    >
+  >
+  <TRACK {8E544FFD-FF2B-44BA-B7A5-C58111C138F5}
+    NAME 21
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {8E544FFD-FF2B-44BA-B7A5-C58111C138F5}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {57D95131-3E06-437D-B505-377A0E18D70B}
+      WAK 0 0
+    >
+  >
+  <TRACK {C85A04A1-F185-4424-AE79-E391CAA038AD}
+    NAME 22
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C85A04A1-F185-4424-AE79-E391CAA038AD}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {9839649B-592C-4D2B-9BAF-14207766236F}
+      WAK 0 0
+    >
+  >
+  <TRACK {3D24A65B-4C6D-4C41-B6AE-375F41DD73CF}
+    NAME 23
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3D24A65B-4C6D-4C41-B6AE-375F41DD73CF}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {D763C94E-5F16-4902-B546-4C5B74E4D21B}
+      WAK 0 0
+    >
+  >
+  <TRACK {70459E8E-20BB-4610-84A6-E275AAD88AE5}
+    NAME 24
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {70459E8E-20BB-4610-84A6-E275AAD88AE5}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {CDA3E410-DCB8-4BCD-8B60-1193E9FBB93F}
+      WAK 0 0
+    >
+  >
+  <TRACK {A78C0C4C-0F60-4728-8CFF-B1F493A7E6DC}
+    NAME 25
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A78C0C4C-0F60-4728-8CFF-B1F493A7E6DC}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {A6D9D4A8-2E92-46C2-9006-F3F0E922A7D4}
+      WAK 0 0
+    >
+  >
+  <TRACK {02ECAA65-E48E-435F-98F2-C0B16581AA2B}
+    NAME 26
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {02ECAA65-E48E-435F-98F2-C0B16581AA2B}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {046045FB-14CF-4314-8876-185F07DB91FC}
+      WAK 0 0
+    >
+  >
+  <TRACK {8958BD4D-63BF-4A82-BF9A-A919C0030EDC}
+    NAME 27
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {8958BD4D-63BF-4A82-BF9A-A919C0030EDC}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {E03A4A3E-705F-4F81-B61D-93C0A7404FD4}
+      WAK 0 0
+    >
+  >
+  <TRACK {395192CB-F4B2-4BC0-9060-EA2DD952F4F1}
+    NAME 28
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {395192CB-F4B2-4BC0-9060-EA2DD952F4F1}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {14B8717B-DE6D-4765-8778-8D30E4350D41}
+      WAK 0 0
+    >
+  >
+  <TRACK {00B8D92F-E596-4D6B-B6FB-C9639264B54A}
+    NAME 29
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {00B8D92F-E596-4D6B-B6FB-C9639264B54A}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {7E3D7995-589F-42FE-88E3-A2DFCFF3B416}
+      WAK 0 0
+    >
+  >
+  <TRACK {BB6B5856-0F0C-4733-BAFC-704C38F3FCDE}
+    NAME 30
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {BB6B5856-0F0C-4733-BAFC-704C38F3FCDE}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {733DFF17-B0B3-4C25-8B4E-4DCAF9A260C0}
+      WAK 0 0
+    >
+  >
+  <TRACK {AFB59EEC-E5D2-43CA-B28C-2841C27E61AA}
+    NAME 31
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {AFB59EEC-E5D2-43CA-B28C-2841C27E61AA}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {90901624-DD1C-4ADA-84FD-56118D6082EB}
+      WAK 0 0
+    >
+  >
+  <TRACK {1652B01E-74F0-4E4D-B3D5-5EA229BCD077}
+    NAME 32
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {1652B01E-74F0-4E4D-B3D5-5EA229BCD077}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {17FAD7CD-90D7-4BE0-9AF0-FE4503B386BD}
+      WAK 0 0
+    >
+  >
+  <TRACK {C5C0E9AA-E4CB-4DF9-8106-D04A669237A0}
+    NAME 33
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C5C0E9AA-E4CB-4DF9-8106-D04A669237A0}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {74C95223-CF95-4794-975B-8EE0F804F562}
+      WAK 0 0
+    >
+  >
+  <TRACK {85F8CD0D-A7ED-4F01-8A0E-9674AD2F16EC}
+    NAME 34
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {85F8CD0D-A7ED-4F01-8A0E-9674AD2F16EC}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {12C05092-8CF7-4FCB-B2D8-7EE153CE33FC}
+      WAK 0 0
+    >
+  >
+  <TRACK {55E5061F-F421-4B6F-962A-FD253001976C}
+    NAME 35
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {55E5061F-F421-4B6F-962A-FD253001976C}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {2798FCA9-E98E-43BD-9873-B434762FCF38}
+      WAK 0 0
+    >
+  >
+  <TRACK {920F9E66-F684-4F1E-ACD7-CFBCD83E93B4}
+    NAME 36
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {920F9E66-F684-4F1E-ACD7-CFBCD83E93B4}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {EF468C1A-DFFE-46C0-849D-45149F9035D0}
+      WAK 0 0
+    >
+  >
+  <TRACK {4590DC05-829D-4BCA-ABBE-08E67E136212}
+    NAME 37
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {4590DC05-829D-4BCA-ABBE-08E67E136212}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {B1409315-0D20-4B08-BCC2-C9E3174EB023}
+      WAK 0 0
+    >
+  >
+  <TRACK {3C6B75C1-FCB4-4FD5-8A9E-5D677BEDB4B7}
+    NAME 38
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3C6B75C1-FCB4-4FD5-8A9E-5D677BEDB4B7}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {2FA4336D-060D-415D-BA5E-C66CCB7FB4C7}
+      WAK 0 0
+    >
+  >
+  <TRACK {E4BCB4B9-E336-471E-9334-6E3878724FCE}
+    NAME 39
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {E4BCB4B9-E336-471E-9334-6E3878724FCE}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {8F51F16F-44D6-4FAF-9593-753C5ED920D9}
+      WAK 0 0
+    >
+  >
+  <TRACK {3E0F205E-96E6-4A63-BB43-2AD375B6C77F}
+    NAME 40
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3E0F205E-96E6-4A63-BB43-2AD375B6C77F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {6D358429-7486-46E4-9EE4-220FC5AF6DE4}
+      WAK 0 0
+    >
+  >
+  <TRACK {7FD1D573-FFE6-429F-9C4C-6F9F82628F75}
+    NAME 41
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {7FD1D573-FFE6-429F-9C4C-6F9F82628F75}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {6BF0D62C-105E-4C42-9192-68B0532340F7}
+      WAK 0 0
+    >
+  >
+  <TRACK {51317B5A-034E-47AB-8861-087F4FC892A5}
+    NAME 42
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {51317B5A-034E-47AB-8861-087F4FC892A5}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {65002DE1-E644-4670-B36D-A6FEB588B2D6}
+      WAK 0 0
+    >
+  >
+  <TRACK {E8695A71-D8A2-4C45-B3BE-D5191BE1EF0E}
+    NAME 43
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {E8695A71-D8A2-4C45-B3BE-D5191BE1EF0E}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {1B970B43-9145-4F6D-BDD6-9F28AC56BEC5}
+      WAK 0 0
+    >
+  >
+  <TRACK {46A60C96-4946-4D01-97B5-B2DBA0031547}
+    NAME 44
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {46A60C96-4946-4D01-97B5-B2DBA0031547}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {A7C27F5A-0511-4E59-BD03-54958C263D54}
+      WAK 0 0
+    >
+  >
+  <TRACK {341458D2-17CA-47FB-B80F-7AA1A53B13D5}
+    NAME 45
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {341458D2-17CA-47FB-B80F-7AA1A53B13D5}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {3E9BEF22-8012-4FBE-9124-3450D2A49CA5}
+      WAK 0 0
+    >
+  >
+  <TRACK {34D19A8A-17F6-40AD-BBE6-D640F928CD14}
+    NAME 46
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {34D19A8A-17F6-40AD-BBE6-D640F928CD14}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {B92EB6BD-DB22-4984-8441-D341D10FD0FC}
+      WAK 0 0
+    >
+  >
+  <TRACK {84781811-BF4F-4391-8B09-801062CFCC13}
+    NAME 47
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {84781811-BF4F-4391-8B09-801062CFCC13}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {2608A4F8-0FE7-495A-A6C2-58DB884A5FBE}
+      WAK 0 0
+    >
+  >
+  <TRACK {3EEE9E8D-BF46-4D5A-91C6-B3FEF8E8571D}
+    NAME 48
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3EEE9E8D-BF46-4D5A-91C6-B3FEF8E8571D}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {6F42AD53-4DCE-4943-9BD3-D4F33B87D155}
+      WAK 0 0
+    >
+  >
+  <TRACK {4ADA1DF4-3557-4605-802C-51D943FD41AB}
+    NAME 49
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {4ADA1DF4-3557-4605-802C-51D943FD41AB}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {FD0C180A-C63E-43FD-BA3F-BCFB3FA1B4BE}
+      WAK 0 0
+    >
+  >
+  <TRACK {B49D9FFE-C7AD-4B5E-A5A0-32CDE8AD7ECF}
+    NAME 50
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {B49D9FFE-C7AD-4B5E-A5A0-32CDE8AD7ECF}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {8AFB68BB-BB64-4DF4-B966-69C742876BE9}
+      WAK 0 0
+    >
+  >
+  <TRACK {67F6FAC7-77DC-4ED5-89F3-1DB6C88673BD}
+    NAME 51
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {67F6FAC7-77DC-4ED5-89F3-1DB6C88673BD}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {11F86985-D42B-4DB5-BDBC-13B6150F9C10}
+      WAK 0 0
+    >
+  >
+  <TRACK {A6A126E5-7753-419D-8EB7-DC51AF7AD12A}
+    NAME 52
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A6A126E5-7753-419D-8EB7-DC51AF7AD12A}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {7A7E6EF9-8BE6-45C0-8C8E-B1AE8B356766}
+      WAK 0 0
+    >
+  >
+  <TRACK {5386A712-AF44-4B96-9D5C-0056F46DE187}
+    NAME 53
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {5386A712-AF44-4B96-9D5C-0056F46DE187}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {A38D9A60-9957-40F4-9CBC-FCFFFF0A81C2}
+      WAK 0 0
+    >
+  >
+  <TRACK {152B8875-BC0E-4769-A710-5BAB99921730}
+    NAME 54
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {152B8875-BC0E-4769-A710-5BAB99921730}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {4F6B3D97-D58B-4604-B8F9-FA0251861E51}
+      WAK 0 0
+    >
+  >
+  <TRACK {089890B2-2056-484F-9239-39C865026E9B}
+    NAME 55
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {089890B2-2056-484F-9239-39C865026E9B}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {1F0DD560-3E02-42F8-B388-100C34220874}
+      WAK 0 0
+    >
+  >
+  <TRACK {7B633CB6-7FCE-40E6-9784-EA59ADA44C01}
+    NAME 56
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {7B633CB6-7FCE-40E6-9784-EA59ADA44C01}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {AF434A3E-25DC-4F76-BAEF-0E316D67698B}
+      WAK 0 0
+    >
+  >
+  <TRACK {C1ACF8A0-F4FF-46E2-B97C-C9EC5282B135}
+    NAME 57
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C1ACF8A0-F4FF-46E2-B97C-C9EC5282B135}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {078BB869-46B4-49D2-AAE5-120CB1F582B6}
+      WAK 0 0
+    >
+  >
+  <TRACK {CBF207A7-CA98-489B-BAE7-C4980DA88686}
+    NAME 58
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {CBF207A7-CA98-489B-BAE7-C4980DA88686}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {82050138-228C-4E05-967B-96AB32BC2740}
+      WAK 0 0
+    >
+  >
+  <TRACK {2EDB5BA3-F97B-44B8-8350-5F517BD76193}
+    NAME 59
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2EDB5BA3-F97B-44B8-8350-5F517BD76193}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {F30D4A48-0B01-4F57-A840-E91C68E58D9A}
+      WAK 0 0
+    >
+  >
+  <TRACK {63455BD1-9FFF-4581-ACD6-E0B681F10BAA}
+    NAME 60
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {63455BD1-9FFF-4581-ACD6-E0B681F10BAA}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {359E9BB9-BB86-4843-B443-0EC2E8B5E50D}
+      WAK 0 0
+    >
+  >
+  <TRACK {829BD67F-3465-4A4C-8DDF-13F4AA7EBE2F}
+    NAME 61
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {829BD67F-3465-4A4C-8DDF-13F4AA7EBE2F}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {3FEF5548-C961-49E2-A525-4591C403AC71}
+      WAK 0 0
+    >
+  >
+  <TRACK {541E7B0D-B670-4B0F-9E8F-6CAB9167C4B9}
+    NAME 62
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {541E7B0D-B670-4B0F-9E8F-6CAB9167C4B9}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {BBE5AD59-2C8A-4508-9760-8CA9EF277363}
+      WAK 0 0
+    >
+  >
+  <TRACK {26F61A35-83BA-4D86-AE1D-F53345A0E22B}
+    NAME 63
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {26F61A35-83BA-4D86-AE1D-F53345A0E22B}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {86B47BE8-2CD3-4149-A55E-68C8661F20C9}
+      WAK 0 0
+    >
+  >
+  <TRACK {BECF11F8-F7EB-4976-8CF1-F87335877A55}
+    NAME 64
+    PEAKCOL 25231104
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
+    SEL 0
+    REC 0 0 0 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {BECF11F8-F7EB-4976-8CF1-F87335877A55}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS ShowEngine/FixedNoteMapper_withChannel_v1.jsfx ""
+        0 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      MULTIFXLINK 0
+      FLOATPOS 0 0 0 0
+      FXID {93A7F462-7DD5-478B-9F0A-92B57087D3CC}
+      WAK 0 0
+    >
+  >
+  <EXTENSIONS
+  >
+  <EXTSTATE
+    <HORPI_SHOWENGINE_CONFIG
+      CLEAN_PINS {D2D03727-3850-4419-A989-19113C43E1DE},{2F02FB91-9A24-4C2E-86E0-BD8481E2207F},{7F3DD74F-04A5-4BB8-8C44-BB58A48E55AA},{57E84137-D284-4B5A-82E5-ACCEF86599EA}
+      CLEAN_PINS_SET 1
+      CREATE_SPLIT_MODE KEEP_STEREO
+      DEFAULT_BASIS 1/4
+      DEFAULT_BPM 120
+      DEFAULT_CLICK 4/4
+      DEFAULT_FPS 25
+      DEFAULT_LENGTH_MODE preset
+      DEFAULT_MIDI 1
+      ENABLE_CLICK 1
+      ENABLE_DRUM_STEM 1
+      ENABLE_HD_AUDIO 1
+      ENABLE_LIVE 1
+      ENABLE_MIDI_CTRL 1
+      ENABLE_SONG 1
+      ENABLE_TC_MIDI 1
+      ENABLE_TC_SMPTE 1
+      ENABLE_VISUAL 1
+      FIRST_START_MIN 5
+      FIRST_TIMECODE 01:00:00:00
+      GMA3_MUTES @SE_EMPTY_0863@
+      LIVE_MUTES SONG=0.0,LIVE=1,HD_AUDIO=0.0,CLICK=0.0,DRUM_STEM=1,VISUAL=0.0,TC_MIDI=0.0,TC_SMPTE=0.0,MIDI_CTRL=1
+      MA3_TC_SLOT 1
+      MARKER_CUE_MODE_CUSTOM @SE_EMPTY_0863@
+      MARKER_CUE_MODE_DIRECTOR @SE_EMPTY_0863@
+      MARKER_CUE_MODE_FOLLOW @SE_EMPTY_0863@
+      MARKER_CUE_MODE_LASER @SE_EMPTY_0863@
+      MARKER_CUE_MODE_LIGHT @SE_EMPTY_0863@
+      MARKER_CUE_MODE_MOTION @SE_EMPTY_0863@
+      MARKER_CUE_MODE_SFX @SE_EMPTY_0863@
+      MARKER_CUE_MODE_SOUND @SE_EMPTY_0863@
+      MARKER_CUE_MODE_VISUAL @SE_EMPTY_0863@
+      MARKER_EXPORT_INCLUDE_CUSTOM 1
+      MARKER_EXPORT_INCLUDE_DIRECTOR 1
+      MARKER_EXPORT_INCLUDE_FOLLOW 1
+      MARKER_EXPORT_INCLUDE_LASER 1
+      MARKER_EXPORT_INCLUDE_LIGHT 1
+      MARKER_EXPORT_INCLUDE_MOTION 1
+      MARKER_EXPORT_INCLUDE_SFX 1
+      MARKER_EXPORT_INCLUDE_SOUND 1
+      MARKER_EXPORT_INCLUDE_VISUAL 1
+      MARKER_NAMES_UNLOCKED 0
+      MARKER_PALETTE_DEFAULTS_SCHEMA 0833
+      MARKER_SETUP_COLOR_CUSTOM 0,0,0
+      MARKER_SETUP_COLOR_DIRECTOR 255,0,0
+      MARKER_SETUP_COLOR_FOLLOW 0,220,170
+      MARKER_SETUP_COLOR_LASER 255,230,0
+      MARKER_SETUP_COLOR_LIGHT 0,210,255
+      MARKER_SETUP_COLOR_MOTION 40,90,255
+      MARKER_SETUP_COLOR_SFX 255,120,0
+      MARKER_SETUP_COLOR_SOUND 0,220,80
+      MARKER_SETUP_COLOR_VISUAL 220,0,255
+      MARKER_SETUP_ENABLE_CUSTOM 1
+      MARKER_SETUP_ENABLE_DIRECTOR 1
+      MARKER_SETUP_ENABLE_FOLLOW 1
+      MARKER_SETUP_ENABLE_LASER 1
+      MARKER_SETUP_ENABLE_LIGHT 1
+      MARKER_SETUP_ENABLE_MOTION 1
+      MARKER_SETUP_ENABLE_SFX 1
+      MARKER_SETUP_ENABLE_SOUND 1
+      MARKER_SETUP_ENABLE_VISUAL 1
+      MARKER_SETUP_NAME_CUSTOM Custom
+      MARKER_SETUP_NAME_DIRECTOR @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_FOLLOW @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_LASER @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_LIGHT @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_MOTION @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_SFX @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_SOUND @SE_EMPTY_0863@
+      MARKER_SETUP_NAME_VISUAL @SE_EMPTY_0863@
+      MARKER_TIME_BASE_CUSTOM @SE_EMPTY_0863@
+      MARKER_TIME_BASE_DIRECTOR @SE_EMPTY_0863@
+      MARKER_TIME_BASE_FOLLOW @SE_EMPTY_0863@
+      MARKER_TIME_BASE_LASER @SE_EMPTY_0863@
+      MARKER_TIME_BASE_LIGHT @SE_EMPTY_0863@
+      MARKER_TIME_BASE_MOTION @SE_EMPTY_0863@
+      MARKER_TIME_BASE_SFX @SE_EMPTY_0863@
+      MARKER_TIME_BASE_SOUND @SE_EMPTY_0863@
+      MARKER_TIME_BASE_VISUAL @SE_EMPTY_0863@
+      MASTER_SEND_CLICK AUTO
+      MASTER_SEND_DRUM_STEM AUTO
+      MASTER_SEND_HD_AUDIO AUTO
+      MASTER_SEND_LIVE AUTO
+      MASTER_SEND_MIDI_CTRL 0
+      MASTER_SEND_SONG AUTO
+      MASTER_SEND_TC_MIDI 0
+      MASTER_SEND_TC_SMPTE 0
+      MASTER_SEND_VISUAL AUTO
+      MIDI_ITEM_GRID_LENGTH 1
+      MIDI_ITEM_HOTKEY @SE_EMPTY_0863@
+      MIDI_ITEM_NOTE_LENGTH 1/4
+      NS_BPM_ON 1
+      NS_CLICK_ON 1
+      NS_TC_ON 1
+      OSC_ACTIVE_CREATE 0
+      OSC_ACTIVE_CURRENT 0
+      OSC_ACTIVE_DELETE 0
+      OSC_ACTIVE_EDIT 0
+      OSC_ACTIVE_GO 1
+      OSC_ACTIVE_LIGHT 1
+      OSC_ACTIVE_NEXT 1
+      OSC_ACTIVE_PREV 1
+      OSC_ACTIVE_SELECT 0
+      OSC_ACTIVE_SETLIST 0
+      OSC_ACTIVE_STOP 1
+      OSC_COMMAND_CREATE 'Plugin "ShowEngine" "CREATE"'
+      OSC_COMMAND_CURRENT 'Plugin "ShowEngine" "CURRENT"'
+      OSC_COMMAND_DELETE 'Plugin "ShowEngine" "DELETE"'
+      OSC_COMMAND_EDIT 'Plugin "ShowEngine" "EDIT"'
+      OSC_COMMAND_SELECT 'Plugin "ShowEngine" "SELECT"'
+      OSC_COMMAND_SETLIST 'Plugin "ShowEngine" "SETLIST"'
+      OSC_COMMAND_VERSION 'Plugin "ShowEngine" "VERSION"'
+      OSC_COMMANDS_UNLOCKED 0
+      OSC_OVERRIDES_SCHEMA 0861
+      OSC_VARIABLE_ACTIVE_ACTUAL 0
+      OSC_VARIABLE_ACTIVE_BPM 0
+      OSC_VARIABLE_ACTIVE_DURATION 0
+      OSC_VARIABLE_ACTIVE_INFO 0
+      OSC_VARIABLE_ACTIVE_NAME 0
+      OSC_VARIABLE_ACTIVE_TC_START 0
+      OSC_VARIABLE_ACTUAL $actualsong
+      OSC_VARIABLE_BPM $songbpm
+      OSC_VARIABLE_DURATION $songduration
+      OSC_VARIABLE_ID $songid
+      OSC_VARIABLE_INFO $songseqenceinfo
+      OSC_VARIABLE_NAME $songname
+      OSC_VARIABLE_ORDER $setlistorder
+      OSC_VARIABLE_SETLIST $setlistname
+      OSC_VARIABLE_TC_START $songtimecodestart
+      OSC_VARIABLE_VERSION $songversion
+      OSC_VARIABLE_VERSION_INFO $songversioninfo
+      OSC_VARIABLES_UNLOCKED 0
+      ROUTE_TYPE_CLICK Audio
+      ROUTE_TYPE_DRUM_STEM Audio
+      ROUTE_TYPE_HD_AUDIO Audio
+      ROUTE_TYPE_LIVE Audio
+      ROUTE_TYPE_MIDI_CTRL MIDI
+      ROUTE_TYPE_SONG Audio
+      ROUTE_TYPE_TC_MIDI MIDI
+      ROUTE_TYPE_TC_SMPTE Audio
+      ROUTE_TYPE_VISUAL Audio
+      SETUP_STORAGE_SCHEMA 0850
+      SHOW_BAND_NAME @SE_EMPTY_0863@
+      SHOW_DATE @SE_EMPTY_0863@
+      SHOW_VENUE @SE_EMPTY_0863@
+      SHOWCALLER_CUE_MODE_CUSTOM manual
+      SHOWCALLER_CUE_MODE_DIRECTOR info
+      SHOWCALLER_CUE_MODE_FOLLOW timecode
+      SHOWCALLER_CUE_MODE_LASER timecode
+      SHOWCALLER_CUE_MODE_LIGHT timecode
+      SHOWCALLER_CUE_MODE_MOTION timecode
+      SHOWCALLER_CUE_MODE_SFX timecode
+      SHOWCALLER_CUE_MODE_SOUND timecode
+      SHOWCALLER_CUE_MODE_VISUAL timecode
+      SHOWCALLER_INCLUDE_CUSTOM 0
+      SHOWCALLER_INCLUDE_DIRECTOR 0
+      SHOWCALLER_INCLUDE_FOLLOW 1
+      SHOWCALLER_INCLUDE_LASER 1
+      SHOWCALLER_INCLUDE_LIGHT 1
+      SHOWCALLER_INCLUDE_MOTION 1
+      SHOWCALLER_INCLUDE_SFX 1
+      SHOWCALLER_INCLUDE_SOUND 1
+      SHOWCALLER_INCLUDE_VISUAL 1
+      SHOWCALLER_LABEL_MODE_CUSTOM marker_name
+      SHOWCALLER_LABEL_MODE_DIRECTOR type_name
+      SHOWCALLER_LABEL_MODE_FOLLOW marker_name
+      SHOWCALLER_LABEL_MODE_LASER marker_name
+      SHOWCALLER_LABEL_MODE_LIGHT marker_name
+      SHOWCALLER_LABEL_MODE_MOTION marker_name
+      SHOWCALLER_LABEL_MODE_SFX marker_name
+      SHOWCALLER_LABEL_MODE_SOUND marker_name
+      SHOWCALLER_LABEL_MODE_VISUAL marker_name
+      SONG_GAP_MIN 5
+      SONG_LEN_MIN 5
+      TIMECODE_STEP 00:30:00:00
+      TRACK_CLICK CLICK
+      TRACK_DRUM_STEM DRUM
+      TRACK_HD_AUDIO HD
+      TRACK_LIVE "LIVE REC"
+      TRACK_MIDI_CTRL "SHOW CONTROL (MIDI)"
+      TRACK_SHOW_ROOT "SHOW CONTROL"
+      TRACK_SONG SONG
+      TRACK_TC_MIDI "TIMECODE (MIDI)"
+      TRACK_TC_SMPTE "TIMECODE (SMPTE)"
+      TRACK_VISUAL VISUAL
+    >
+    <HORPI_SHOWENGINE_LOCAL_COPY
+      ADV_LOCK_SAFETY v:OFF
+      ADV_MARKER_DISPLAY_SAFETY v:PLUGIN_START
+      ADV_MASTER_SEND_SAFETY v:EVERY_FUNCTION
+      ADV_MIDI_OUTPUT_FORCE v:PLUGIN_START
+      ADV_TC_OUTPUT_FORCE v:PLUGIN_START
+      ADV_TIMEBASE_SAFETY v:EVERY_FUNCTION
+      AUTO_RUNTIME_SAFETY v:1
+      CLOCK_AUTO v:1
+      CUSTOM_MUTES v:SONG=1.0,LIVE=0.0,HD_AUDIO=1.0,TC_SMPTE=0.0,TC_MIDI=0.0,DRUM_STEM=0.0,CLICK=1.0,MIDI_CTRL=1.0,VISUAL=0.0
+      CUSTOM_MUTES_2 v:SONG=1.0,LIVE=0.0,HD_AUDIO=1.0,TC_SMPTE=0.0,TC_MIDI=1.0,DRUM_STEM=0.0,CLICK=1.0,MIDI_CTRL=1.0,VISUAL=0.0
+      EXPORT_COLOR v:1
+      EXPORT_COLOR_MODE v:ROW
+      EXPORT_FIELD_DURATION v:1
+      EXPORT_FIELD_INFO v:1
+      EXPORT_FIELD_NOTE v:1
+      EXPORT_FIELD_ORDER v:1
+      EXPORT_FIELD_PYRO v:0
+      EXPORT_FIELD_SONG v:1
+      EXPORT_FIELD_TC_IN v:1
+      EXPORT_FIELD_TC_OUT v:1
+      EXPORT_FIELD_TIME_IN v:1
+      EXPORT_FIELD_TIME_OUT v:1
+      EXPORT_FORMAT v:SHOWENGINE
+      EXPORT_INCLUDE_CUSTOM v:1
+      EXPORT_INCLUDE_DIRECTOR v:1
+      EXPORT_INCLUDE_FOLLOW v:1
+      EXPORT_INCLUDE_LASER v:1
+      EXPORT_INCLUDE_LIGHT v:1
+      EXPORT_INCLUDE_MOTION v:1
+      EXPORT_INCLUDE_SFX v:1
+      EXPORT_INCLUDE_SOUND v:1
+      EXPORT_INCLUDE_VISUAL v:1
+      EXPORT_INFO_POS v:TOP_CENTER
+      EXPORT_KIND v:SETLIST
+      EXPORT_LOGO_ON v:1
+      EXPORT_LOGO_PATH "v:ShowEngine Assets/logo_20261005_214253.png"
+      EXPORT_LOGO_POS v:TOP_LEFT
+      EXPORT_OUTPUT_FOLDER v:
+      EXPORT_OVERRIDE_OUTPUT_MA3_MIDI v:
+      EXPORT_OVERRIDE_OUTPUT_MA3_OSC v:
+      EXPORT_OVERRIDE_OUTPUT_MA3_TC v:C:\Users\horpi\Downloads
+      EXPORT_OVERRIDE_OUTPUT_MARKERS v:C:\Users\horpi\Downloads
+      EXPORT_OVERRIDE_OUTPUT_SE v:C:\Users\horpi\Downloads
+      EXPORT_OVERRIDE_OUTPUT_SETLIST v:C:\Users\horpi\Downloads
+      EXPORT_PALETTE_PACK v:Military
+      EXPORT_POST_ACTION v:RESET_ALL
+      EXPORT_SCHEMA_VERSION v:1
+      EXPORT_SEPARATOR_AFTER v:
+      EXPORT_SEPARATOR_STYLE v:SPACE
+      EXPORT_SONG_SLICE v:0
+      EXPORT_SPACER_1_AFTER "v:1 2 3"
+      EXPORT_SPACER_1_STYLE v:THICK
+      EXPORT_SPACER_2_AFTER "v:9, 15 ; 5"
+      EXPORT_SPACER_2_STYLE v:LINE
+      EXPORT_TYPE_SLICE v:0
+      FORCE_TIMEBASE v:1
+      GRID_COLUMNS v:4
+      INPUT_AUDIO v:
+      INPUT_LOGO v:
+      INPUT_MIDI v:
+      INPUT_SE v:
+      INPUT_TC v:
+      INPUT_VIDEO v:
+      LAST_INPUT_AUDIO v:
+      LAST_INPUT_LOGO v:C:\ProgramData\MALightingTechnology\gma3_library\media\images
+      LAST_INPUT_MIDI v:
+      LAST_INPUT_SE v:
+      LAST_INPUT_TC v:
+      LAST_INPUT_VIDEO v:
+      LIVE_CLEAN v:OFF
+      LIVE_CLOCK v:OFF
+      LIVE_CLOCK_AUTO v:1
+      LIVE_CUSTOM v:OFF
+      LIVE_FULLSCREEN v:1
+      LIVE_GRID_COLUMNS v:4
+      LIVE_MUTES_ACCESS v:OFF
+      LIVE_NAV v:HOLD
+      LIVE_REGION_END_BEHAVIOR v:NEXT_SONG
+      LIVE_SETLIST v:DOUBLE
+      LIVE_SHOW_INACTIVE_SONGS v:0
+      LIVE_STEP_PLAYBACK v:KEEP
+      MARKER_SETUP_HOTKEY_CUSTOM v:
+      MARKER_SETUP_HOTKEY_DIRECTOR v:
+      MARKER_SETUP_HOTKEY_FOLLOW v:
+      MARKER_SETUP_HOTKEY_GLOBAL v:
+      MARKER_SETUP_HOTKEY_LASER v:
+      MARKER_SETUP_HOTKEY_LIGHT v:
+      MARKER_SETUP_HOTKEY_MOTION v:
+      MARKER_SETUP_HOTKEY_SFX v:
+      MARKER_SETUP_HOTKEY_SOUND v:
+      MARKER_SETUP_HOTKEY_VISUAL v:
+      OSC_BIND_IP v:127.0.0.1
+      OSC_ENABLE v:0
+      OSC_RECEIVE v:0
+      OSC_RECEIVE_PORT v:8001
+      OSC_RETURN_IP v:127.0.0.1
+      OSC_SEND v:0
+      OSC_SEND_PORT v:8000
+      OSC_TARGET_IP v:127.0.0.1
+      OUTPUT_MA3_MIDI v:
+      OUTPUT_MA3_OSC v:
+      OUTPUT_MA3_TC v:
+      OUTPUT_MARKERS v:
+      OUTPUT_SE v:
+      OUTPUT_SETLIST v:
+      PROFILE_DATE v:
+      PROFILE_INFO v:
+      PROFILE_NAME v:
+      REGION_END_BEHAVIOR v:BACK_TO_START
+      ROUTE_CLICK v:None
+      ROUTE_DRUM_STEM v:None
+      ROUTE_HD_AUDIO v:None
+      ROUTE_LIVE v:None
+      ROUTE_MIDI_CTRL v:None
+      ROUTE_SONG v:None
+      ROUTE_TC_MIDI v:None
+      ROUTE_TC_SMPTE v:None
+      ROUTE_VISUAL v:None
+      SCHEMA 0850
+      SHOW_CONTROL_MASTER_OFF v:1
+      SHOW_INACTIVE_SONGS v:0
+      STANDARD_STEP_PLAYBACK v:STOP
+      UI_BRIGHTNESS v:Dark
+      UI_LANGUAGE v:English
+      UI_OPEN_DIRECTION v:LEFT
+      UI_PALETTE_PACK v:Horpi
+    >
+  >
+>

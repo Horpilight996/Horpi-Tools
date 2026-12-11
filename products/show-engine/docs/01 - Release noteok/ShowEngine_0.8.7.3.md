@@ -1,0 +1,14 @@
+# ShowEngine 0.8.7.3 – fájlos Local setup, startup és profilbetöltés
+
+Alap: a 0.8.7.2 ellenőrzött másolata. Az R2 visszajelzéseinek célzott javítása, nem R3. Fejlesztői tesztkiadás, natív felhasználói próba még hátra.
+
+- A Local setup tartós forrása kizárólag a REAPER erőforrásmappáján belüli Data/ShowEngine/Profiles/LOCAL.se-setup. Memóriában csak az aktuális futás gyorsítótára marad. A korábbi HORPI_SHOWENGINE_LOCAL_SETUP és a Local setup régi UI-kulcsai többé nem olvasási/mentési források.
+- A Local meglétét érvényes profilfájl határozza meg, nem PROFILE_SAVED jelző. A régi reaper-extstate.ini bejegyzéseit a kiadás figyelmen kívül hagyja, nem törli és nem importálja őket automatikusan. A törölt profilokat nem támasztja fel rejtett beállításból vagy a régi Data/ShowEngine/setup.se-setup fájlból.
+- A mentett projekt puszta megnyitása nem hozza létre újra a hiányzó Local fájlt. Az eddigi normál SE/Local mentés, projektmentés-figyelés és a startup Local/default aktiválása továbbra is létrehozhatja az SE mappájában a Local pillanatképet. Ez nem az új, későbbre tervezett autosave-funkció.
+- A Show saját setupmásolata továbbra is az RPP része, hogy a Local/Show választás megmaradjon. A zenekar/helyszín/dátum nem kerül Local profilba.
+- A korábban csak lekérdezéskor megadott Setlist/Markers exportalapértékek regisztrált mezők lettek, hogy ezek a tartós választások is visszaolvashatók legyenek az új fájlos tárolásból. Az export-reset szabály nem változott. A régi profilformátum olvasható marad.
+- A fájlírás a meglévő ideiglenes fájl/előző másolat módszert használja. Sérült Local profil nem írható felül automatikusan. Local fájlírási hibánál a kapcsolódó RPP-beállítás visszaáll.
+- Startup: egyszeri fókuszkérés az első megjelenéskor; a profilválasztó nyitottsága minden képkockán újraszámolt; a számláló a tényleges setupnyitottságot használja egy beragadható szerkesztőjelző helyett. A visszaadott számolási állapot az interakció miatti szünetet is tükrözi. Egér fölött, aktív szerkesztésnél, beállító/Health ablaknál vagy másik ablak fókuszánál a korábbi szüneteltetés megmarad.
+- Profil Load: a kijelölés a kérés szerint megszűnik. A betöltött profil neve és infója viszont megmarad a szerkesztett beállításokban. A Load szerkesztésre tölt, Save aktivál és Cancel visszavon; a tájékoztatás a Profiles oldalon jelenik meg, nem külön Close felugróban.
+
+Ellenőrzés: Lua 5.4 fordítás; a körben megváltozott 22 függvény határának ellenőrzése; 611 korábbi függvény utasításai változatlanok, egy közös fájlos mentő segéd került be. Célzott memóriabeli próba: régi REAPER-állapot figyelmen kívül hagyása, mentés/visszaolvasás, törölt/sérült Local fájl, írási hiba visszagörgetése, exportválasztás tárolása, profilnév/infó megőrzése és Cancel, számláló szünet/folytatás, egyszeri fókuszkérés. Natív REAPER-próba és valódi felhasználói fájlírás nem történt. Az ablakfókusz tényleges Windows-viselkedését a felhasználói próba ellenőrzi.

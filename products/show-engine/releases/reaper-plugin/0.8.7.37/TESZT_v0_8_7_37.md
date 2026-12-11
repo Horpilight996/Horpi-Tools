@@ -1,0 +1,5 @@
+# ShowEngine 0.8.7.37 ellenőrzése
+
+1. **Profilok.** Töltsd be a SHOW-t. Hozz létre két, azonos nevű, de eltérő infójú tesztprofilt. Töröld az egyiket. A megerősítés a kiválasztott fájl teljes útvonalát írja ki. Ellenőrizd, hogy a fájl eltűnt, a másik profil megmaradt, és újraindítás után a törölt profil a Setupban és a Startup választójában is hiányzik. Az Auto save törlését csak akkor próbáld, ha a helyi másolata nélkülözhető. Újraindítás után is maradjon távol. Visszaállításhoz válts új profil mentésére, adj meg `Auto save` nevet üres infóval, majd ments.
+2. **Live.** Ablakos Live módban húzd keskenyebbre, szélesebbre és alacsonyabbra az ablakot. A dalrács és a többi vezérlő igazodjon a rendelkezésre álló helyhez. Válts teljes képernyőre, majd vissza, és ellenőrizd az alsó gombokat és a dalok görgetését is.
+3. **Dalszerkesztők.** Nyisd meg egymás után mindhármat. Amíg az egyik nyitva van, a másik kettő gombja legyen inaktív. Bezárás után ismét megnyithatók. Az Editen belül próbáld ki a Prev song és a Next song gombot. A Version a megnyitáskor aktuális dalt használja.
