@@ -1,0 +1,81 @@
+{
+  "show-engine": {
+    "windows": null,
+    "macos": null,
+    "android": null,
+    "ios": null,
+    "reaper-plugin": "0.8.7.38",
+    "grandma3-plugin": null
+  },
+  "cue-engine": {
+    "windows": null,
+    "macos": null,
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null,
+    "web": null
+  },
+  "network-engine": {
+    "windows": null,
+    "macos": null,
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null,
+    "web": null
+  },
+  "hack-engine": {
+    "grandma3-plugin": null,
+    "grandma2-plugin": null
+  },
+  "lock-engine": {
+    "grandma3-plugin": null,
+    "grandma2-plugin": null
+  },
+  "pyro-engine": {
+    "grandma3-plugin": null,
+    "grandma2-plugin": null
+  },
+  "stage-rat": {
+    "android": null,
+    "ios": null
+  },
+  "tour-sheet": {
+    "windows": null,
+    "macos": null,
+    "android": null,
+    "ios": null,
+    "web": null
+  },
+  "rider-finder": {
+    "windows": null,
+    "macos": null,
+    "android": null,
+    "ios": null,
+    "web": null
+  },
+  "game-1": {
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null
+  },
+  "game-2": {
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null
+  },
+  "game-3": {
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null
+  },
+  "game-4": {
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null
+  },
+  "game-5": {
+    "android": null,
+    "ios": null,
+    "grandma3-plugin": null
+  }
+}
