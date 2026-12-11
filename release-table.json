@@ -1,0 +1,2270 @@
+[
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.38",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.38",
+    "code": {
+      "version": "0.8.7.38",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_38.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_38.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.37",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.37",
+    "code": {
+      "version": "0.8.7.37",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_37.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_37.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.36",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.36",
+    "code": {
+      "version": "0.8.7.36",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_36.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_36.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.35",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.35",
+    "code": {
+      "version": "0.8.7.35",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_35.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_35.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.34",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.34",
+    "code": {
+      "version": "0.8.7.34",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_34.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_34.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.33",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.33",
+    "code": {
+      "version": "0.8.7.33",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_33.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_33.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.32",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.32",
+    "code": {
+      "version": "0.8.7.32",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_32.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_32.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.31",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.31",
+    "code": {
+      "version": "0.8.7.31",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_31.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_31.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.30",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.30",
+    "code": {
+      "version": "0.8.7.30",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_30.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_30.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.29",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.29",
+    "code": {
+      "version": "0.8.7.29",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_29.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_29.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.28",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.28",
+    "code": {
+      "version": "0.8.7.28",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_28.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_28.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.27",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.27",
+    "code": {
+      "version": "0.8.7.27",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_27.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_27.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.26",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.26",
+    "code": {
+      "version": "0.8.7.26",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_26.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_26.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.25",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.25",
+    "code": {
+      "version": "0.8.7.25",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_25.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_25.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.24",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.24",
+    "code": {
+      "version": "0.8.7.24",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_24.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_24.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.23",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.23",
+    "code": {
+      "version": "0.8.7.23",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_23.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_23.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.22",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.22",
+    "code": {
+      "version": "0.8.7.22",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_22.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_22.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.21",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.21",
+    "code": {
+      "version": "0.8.7.21",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_21.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_21.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.20",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.20",
+    "code": {
+      "version": "0.8.7.20",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_20.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_20.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.19",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.19",
+    "code": {
+      "version": "0.8.7.19",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_19.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_19.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.18",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.18",
+    "code": {
+      "version": "0.8.7.18",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_18.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_18.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.17",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.17",
+    "code": {
+      "version": "0.8.7.17",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_17.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_17.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.16",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.16",
+    "code": {
+      "version": "0.8.7.16",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_16.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_16.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.15",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.15",
+    "code": {
+      "version": "0.8.7.15",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_15.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_15.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.14",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.14",
+    "code": {
+      "version": "0.8.7.14",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_14.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_14.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.13",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.13",
+    "code": {
+      "version": "0.8.7.13",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_13.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_13.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.12",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.12",
+    "code": {
+      "version": "0.8.7.12",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_12.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_12.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.11",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.11",
+    "code": {
+      "version": "0.8.7.11",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_11.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_11.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.10",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.10",
+    "code": {
+      "version": "0.8.7.10",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_10.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_10.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.9",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.9",
+    "code": {
+      "version": "0.8.7.9",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_9.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_9.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.8",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.8",
+    "code": {
+      "version": "0.8.7.8",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_8.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_8.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.7",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.7",
+    "code": {
+      "version": "0.8.7.7",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_7.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_7.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.6",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.6",
+    "code": {
+      "version": "0.8.7.6",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_6.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_6.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.5",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.5",
+    "code": {
+      "version": "0.8.7.5",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_5.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_5.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.4",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.4",
+    "code": {
+      "version": "0.8.7.4",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_4.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_4.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.3",
+    "code": {
+      "version": "0.8.7.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_3.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.2",
+    "code": {
+      "version": "0.8.7.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_2.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.7.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.7.1",
+    "code": {
+      "version": "0.8.7.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_7_1.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_7_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.23",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.23",
+    "code": {
+      "version": "0.8.6.23",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_23.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_23.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.22",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.22",
+    "code": {
+      "version": "0.8.6.22",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_22.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_22.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.21",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.21",
+    "code": {
+      "version": "0.8.6.21",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_21.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_21.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.20",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.20",
+    "code": {
+      "version": "0.8.6.20",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_20.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_20.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.19",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.19",
+    "code": {
+      "version": "0.8.6.19",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_19.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_19.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.18",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.18",
+    "code": {
+      "version": "0.8.6.18",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_18.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_18.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.17",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.17",
+    "code": {
+      "version": "0.8.6.17",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_17.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_17.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.16",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.16",
+    "code": {
+      "version": "0.8.6.16",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_16.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_16.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.15",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.15",
+    "code": {
+      "version": "0.8.6.15",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_15.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_15.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.14",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.14",
+    "code": {
+      "version": "0.8.6.14",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_14.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_14.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.13",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.13",
+    "code": {
+      "version": "0.8.6.13",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_13.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_13.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.12",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.12",
+    "code": {
+      "version": "0.8.6.12",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_12.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_12.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.11",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.11",
+    "code": {
+      "version": "0.8.6.11",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_11.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_11.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.10",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.10",
+    "code": {
+      "version": "0.8.6.10",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_10.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_6_10.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.9",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.9",
+    "code": {
+      "version": "0.8.6.9",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_9.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_6_9.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.8",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.8",
+    "code": {
+      "version": "0.8.6.8",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_8.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_8.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.7",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.7",
+    "code": {
+      "version": "0.8.6.7",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_7.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_7.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.6",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.6",
+    "code": {
+      "version": "0.8.6.6",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_6.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_6.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.5",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.5",
+    "code": {
+      "version": "0.8.6.5",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_5.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_5.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.4",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.4",
+    "code": {
+      "version": "0.8.6.4",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_4.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.8.6.4",
+        "headerVersions": [
+          "0.8.6.0"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_4.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.3",
+    "code": {
+      "version": "0.8.6.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_3.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.8.6.3",
+        "headerVersions": [
+          "0.8.6.0"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.2",
+    "code": {
+      "version": "0.8.6.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_2.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.8.6.2",
+        "headerVersions": [
+          "0.8.6.0"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.1",
+    "code": {
+      "version": "0.8.6.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_1.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.8.6.1",
+        "headerVersions": [
+          "0.8.6.0"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.6.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.6.0",
+    "code": {
+      "version": "0.8.6.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_6_0.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_6_0.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.5.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.5.1",
+    "code": {
+      "version": "0.8.5.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_5_1.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_5_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.5.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.5.0",
+    "code": {
+      "version": "0.8.5.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_5_0.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_5_0.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.4.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.4.3",
+    "code": {
+      "version": "0.8.4.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_4_3.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_4_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.4.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.4.2",
+    "code": {
+      "version": "0.8.4.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_4_2.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_4_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.4.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.4.1",
+    "code": {
+      "version": "0.8.4.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_4_1.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_4_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.4.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.4.0",
+    "code": {
+      "version": "0.8.4.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_4_0.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_4_0.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.3.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.3.3",
+    "code": {
+      "version": "0.8.3.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_3_3.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_3_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.3.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.3.2",
+    "code": {
+      "version": "0.8.3.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_3_2.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_3_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.3.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.3.1",
+    "code": {
+      "version": "0.8.3.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_3_1.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_3_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.3.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.3.0",
+    "code": {
+      "version": "0.8.3.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_3_0.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_3_0.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.2.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.2.1",
+    "code": {
+      "version": "0.8.2.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_2_1.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_2_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.2.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.2.0",
+    "code": {
+      "version": "0.8.2.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_2_0.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_2_0.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.7",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.7",
+    "code": {
+      "version": "0.8.1.7",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_7.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_1_7.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.6",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.6",
+    "code": {
+      "version": "0.8.1.6",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_6.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_1_6.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.5",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.5",
+    "code": {
+      "version": "0.8.1.5",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_5.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_1_5.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.4",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.4",
+    "code": {
+      "version": "0.8.1.4",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_4.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_8_1_4.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.3",
+    "code": {
+      "version": "0.8.1.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_3.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_1_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.2",
+    "code": {
+      "version": "0.8.1.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_2.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_1_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.1.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.1.1",
+    "code": {
+      "version": "0.8.1.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_1_1.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/TESZT_v0_8_1_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.8.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.8.0",
+    "code": {
+      "version": "0.8.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_8_0.lua"
+    },
+    "installer": null,
+    "releaseNote": "01 - Source/RELEASE_NOTES.md",
+    "testGuide": "01 - Source/ShowEngine_0_8_0_TEST_GUIDE.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.7",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.7",
+    "code": {
+      "version": "0.7.7",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_7.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_7.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.6",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.6",
+    "code": {
+      "version": "0.7.6",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_6.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_6.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.5",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.5",
+    "code": {
+      "version": "0.7.5",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_5.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_5.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.4",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.4",
+    "code": {
+      "version": "0.7.4",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_4.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_4.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.3",
+    "code": {
+      "version": "0.7.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_3.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.2",
+    "code": {
+      "version": "0.7.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_2.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.7.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.7.1",
+    "code": {
+      "version": "0.7.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_7_1.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_7_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.8",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.8",
+    "code": {
+      "version": "0.6.8",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_8.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.6.8",
+        "headerVersions": [
+          "0.6.7"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_8.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.7",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.7",
+    "code": {
+      "version": "0.6.7",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_7.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_7.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.6",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.6",
+    "code": {
+      "version": "0.6.6",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_6.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_6.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.5",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.5",
+    "code": {
+      "version": "0.6.5",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_5.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_5.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.4",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.4",
+    "code": {
+      "version": "0.6.4",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_4.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_4.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.3",
+    "code": {
+      "version": "0.6.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_3.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.2",
+    "code": {
+      "version": "0.6.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_2.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_2.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.6.1",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.6.1",
+    "code": {
+      "version": "0.6.1",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_6_1.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_6_1.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.12",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.12",
+    "code": {
+      "version": "0.5.12",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_12.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_12.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.11",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.11",
+    "code": {
+      "version": "0.5.11",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_11.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_11.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.10",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.10",
+    "code": {
+      "version": "0.5.10",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_10.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_10.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.9",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.9",
+    "code": {
+      "version": "0.5.9",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_9.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_9.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.8",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.8",
+    "code": {
+      "version": "0.5.8",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_8.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_8.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.7",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.7",
+    "code": {
+      "version": "0.5.7",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_7.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_7.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.6",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.6",
+    "code": {
+      "version": "0.5.6",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_6.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_6.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.5",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.5",
+    "code": {
+      "version": "0.5.5",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_5.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_5.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.4",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.4",
+    "code": {
+      "version": "0.5.4",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_4.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_4.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.3",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.3",
+    "code": {
+      "version": "0.5.3",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_3.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": "01 - Source/TESZT_v0_5_3.md",
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.2",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.2",
+    "code": {
+      "version": "0.5.2",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_2.lua"
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": null,
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.5.0",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.5.0",
+    "code": {
+      "version": "0.5.0",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_5_0.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.5.0",
+        "headerVersions": [
+          "0.5.1"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": null,
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.4.15.3.11",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.4.15.3.11",
+    "code": {
+      "version": "0.4.15.3.11",
+      "file": "01 - Source/ShowEngine_by_Horpi_v0_4_15_3_11.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.4.15.3.11",
+        "headerVersions": [
+          "0.4.15.4"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": null,
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  },
+  {
+    "product": "show-engine",
+    "platform": "reaper-plugin",
+    "release": "0.4.15",
+    "releaseFolder": "02 - Show Engine Project/02 - Releasek/05 - REAPER PLUGIN/Release_0.4.15",
+    "code": {
+      "version": "0.4.15",
+      "file": "01 - Source/ShowEngine by Horpi_v0.4.15.lua",
+      "versionEvidence": {
+        "fileNameVersion": "0.4.15",
+        "headerVersions": [
+          "0.4.0"
+        ]
+      }
+    },
+    "installer": null,
+    "releaseNote": null,
+    "testGuide": null,
+    "documents": {
+      "manual": null,
+      "installGuide": null,
+      "startupGuide": null
+    },
+    "addons": [],
+    "demoFiles": []
+  }
+]
